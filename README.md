@@ -95,7 +95,7 @@ only in the successful branch of that operation.
 | `examples/employees.csv` | Four fictional records used by both modes |
 | `Images/` | Original candidate images |
 | `tests/` | Domain, interface, and Web3 adapter tests |
-| `docs/WALKTHROUGH.md` | Code-reading guide and interview practice |
+| `docs/WALKTHROUGH.md` | Code-reading guide and design questions |
 | `docs/BLOCKCHAIN.md` | Optional deployment instructions and contract limitations |
 | `Project_33 (2).sol` | Original Solidity 0.5 contract, retained for study |
 | `contracts/compiled/project_3.json` | Original ABI; this is not deployment bytecode |

@@ -1,4 +1,4 @@
-# Code walkthrough and interview preparation
+# Code walkthrough
 
 ## Read the project in this order
 
@@ -27,7 +27,7 @@
 | Receipt-specific token event | `totalTokens - 1` can refer to another registration when transactions overlap. |
 | Synthetic fixtures | A reviewer can reproduce a demonstration without supplying real personal data. |
 
-## Practice explaining a complete request
+## Follow a complete request
 
 Register Demo Employee One, then vote for Alice with token `0`:
 
@@ -41,10 +41,10 @@ Register Demo Employee One, then vote for Alice with token `0`:
 7. A second vote raises an error without changing any count.
 
 In local blockchain mode, the original contract implements different, incomplete
-rules. Explain that distinction explicitly: passing Python tests does not prove
+rules. Passing Python tests does not prove
 the contract is secure or verify a deployment.
 
-## Interview questions to answer in your own words
+## Design questions
 
 - Why use a set for tokens that have already voted?
 - Why are employee IDs stored as strings during validation?
@@ -56,7 +56,7 @@ the contract is secure or verify a deployment.
 - What would need to change for multiple users to share one persistent election?
 - Why can a client-side check never repair an unrestricted smart contract?
 
-## Small exercises for the next iteration
+## Possible extensions
 
 1. Add a turnout display using registered-voter and vote counts. Write a test
    for zero registrations before dividing.
@@ -65,6 +65,3 @@ the contract is secure or verify a deployment.
 3. Replace SSN-style sample matching with a non-sensitive demonstration code.
    Keep real identity verification outside the scope of the demo.
 
-Before using this project in an interview, run the demo and tests yourself,
-explain the changes above, and distinguish your original work, team work, and
-assistance received. Avoid claims such as “secure production voting system.”
